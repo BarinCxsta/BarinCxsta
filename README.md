@@ -10,7 +10,9 @@
 
 ## Sobre mim
 
-Profissional de **dados e backend** que veio da **operação logística**. Liderei por três anos uma equipe de logística e reposição e depois fui para o setor de rastreamento e telemetria de frota, onde passei a construir as integrações e os sistemas que a própria operação usava.
+Profissional de **dados e backend** que veio da **operação logística**. Trabalhei em centro de distribuição, liderei por três anos uma equipe de logística e reposição e depois fui para o setor de rastreamento e telemetria de frota, onde passei a construir as integrações e os sistemas que a própria operação usava.
+
+Por ter vindo do chão da operação, **quando olho um número, sei o que está acontecendo no pátio e na estrada.**
 
 - 🎓 **Ciência da Computação**, Centro Universitário UNA
 - 📊 **Dados:** Python, SQL e Power BI para tratar dados de telemetria e transformar em indicadores
@@ -19,6 +21,19 @@ Profissional de **dados e backend** que veio da **operação logística**. Lider
 - 🤖 **IA como ferramenta de produtividade**, com revisão, testes e pipeline garantindo o que vai para produção
 
 > Boa parte do meu trabalho está em repositórios privados: código de empresa e projetos acadêmicos em grupo.
+
+## Trajetória
+
+| Período | Onde | O que fiz |
+| --- | --- | --- |
+| 2025 – 2026 | **Grupo SADA**<br><sub>Rastreamento e Telemetria de Frotas</sub> | Monitoramento em tempo real da frota completa do grupo (leves, carretas e cegonhas) com rastreamento, telemetria e videotelemetria. Análise de desvios de rota e riscos, indicadores de segurança e desempenho, tratamento e integração de dados com Python e APIs das plataformas de rastreamento, e desenvolvimento de integrações e sistemas internos. |
+| 2022 – 2025 | **Grupo Supernosso**<br><sub>Chefe de Setor, Logística e Reposição</sub> | Liderança da equipe de logística e reposição: escalas, estoque, inventários e indicadores de ruptura, abastecimento e produtividade. |
+| 2021 – 2022 | **Americanas**<br><sub>Centro de Distribuição</sub> | Recebimento, separação e expedição de mercadorias, controle de estoque e apoio a inventários. |
+
+### Formação
+
+- 🎓 **Bacharelado em Ciência da Computação**, Centro Universitário UNA (2026 – 2030, em andamento)
+- 🔧 **Aprendizagem Industrial em Eletrônica**, SENAI Betim (760 h, 2020)
 
 ## Stack
 
@@ -29,6 +44,7 @@ Profissional de **dados e backend** que veio da **operação logística**. Lider
 | Área | Ferramentas |
 | --- | --- |
 | **Dados** | Python, SQL, Power BI, PostgreSQL, DuckDB, Dagster, arquitetura medalhão |
+| **Logística e frota** | Rastreamento, telemetria e videotelemetria, geolocalização, KPIs operacionais |
 | **Backend** | Java + Spring Boot, PHP + Laravel, FastAPI, Node.js, APIs REST, filas (Kafka, RabbitMQ) |
 | **Frontend** | React, TypeScript, Tailwind CSS |
 | **CI/CD e testes** | GitHub Actions, Docker Compose, JUnit, Vitest, Playwright (E2E) |
@@ -60,6 +76,11 @@ Ingestão e tratamento de dados de rastreadores em arquitetura medalhão (bronze
 - 🗄️ SQL avançado e modelagem de dados
 - 🧠 Fundamentos: algoritmos, estruturas de dados e arquitetura de software
 - 🌎 Inglês técnico
+
+## Disponível para
+
+**Analista de Dados · Analista de BI · Analista de Tracking/Monitoramento · Analista de Logística · Desenvolvedor Backend**
+<br><sub>Betim, Contagem e BH, presencial ou híbrido</sub>
 
 ---
 
